@@ -3,6 +3,18 @@
   <channel>
     <title>Luna</title>
     <item>
+      <title>Luna 0.3.1</title>
+      <pubDate>Tue, 01 Dec 2026 21:40:03 GMT</pubDate>
+      <sparkle:version>137</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Luna follows your Mac.</p>
+<ul><li><b>One window look.</b> The macOS window look is gone. Luna always uses its own frame.</li><li><b>Your Mac&#x27;s accent colour.</b> Luna&#x27;s accent follows the one in System Settings, and changes when it does. Or pick Blue, Purple, Pink, Red, Orange, Yellow, Green, Graphite or any colour in Settings → General. Each Mac keeps its own pick, and an accent picked before 0.3.1 goes back to System.</li><li><b>A purple main icon.</b> The purple glass icon is Luna&#x27;s main icon, first in Settings → General, with the nine other styles after it. The icons that matched the old accents are gone.</li><li><b>Colour never shows alone.</b> Every green, amber and red spot also has a small symbol: ✓ good, ! needs a look, ↑ over budget, ✕ failed.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/mazwrld/luna-releases/releases/download/v0.3.1/Luna-0.3.1.dmg" type="application/octet-stream" sparkle:edSignature="+QA9uxHfVmFjBWw9QygHE4Tk4kOoCfNtRL4LR+tm3XusOXLV+ePqN4iDGd/POy9udD8XCXemAkTeYwJ53PssDg==" length="5863005"/>
+    </item>
+    <item>
       <title>Luna 0.3.0</title>
       <pubDate>Tue, 01 Dec 2026 14:06:52 GMT</pubDate>
       <sparkle:version>130</sparkle:version>
