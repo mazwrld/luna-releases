@@ -3,6 +3,19 @@
   <channel>
     <title>Luna</title>
     <item>
+      <title>Luna 0.3.0</title>
+      <pubDate>Tue, 01 Dec 2026 14:06:52 GMT</pubDate>
+      <sparkle:version>130</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Your Books on every Mac.</p>
+<ul><li><b>Sync with iCloud.</b> Change something on one Mac and it shows on your others. Each part of your Books syncs on its own, so edits on two Macs both stay. If you change the same thing on both, the newer change wins.</li><li><b>Locked end to end.</b> Your Books go to your private iCloud, sealed so Apple can&#x27;t read them.</li><li><b>The first sync never mixes Books.</b> If iCloud already has Books, Luna keeps a copy of this Mac&#x27;s in <code>Before updates</code>, then takes iCloud&#x27;s.</li><li><b>A switch in Settings → General → iCloud</b>, on by default. It shows when Luna last synced, or what&#x27;s wrong (&quot;Signed out of iCloud&quot;, &quot;iCloud is full&quot;).</li><li><b>Statement PDFs stay on their Mac.</b> What Luna read from them syncs. On another Mac, Open PDF tells you which Mac has it.</li><li><b>Backups for each Mac.</b> Each Mac backs up into its own folder in <code>Luna Backups</code>, newest 30 each, and one backup key opens them all.</li><li><b>A clearer upload pill.</b> It names the Statement it&#x27;s reading and what it found. A panel shows each step, the time left, View Statement and Pause.</li><li><b>Statements filter</b> by All, Spending, Transfers or To check, and Delete Statement… asks first.</li><li><b>Forward</b> sits next to Back (⌘]), the arrow keys move through the Category picker, and animations stop with Reduce Motion on.</li><li><b>Better with VoiceOver</b>, and smoother while you resize the window.</li><li><b>Smoother To check scrolling</b>, even with long lists of Transactions.</li><li><b>Quiet when idle or locked.</b> The orb rests when nothing is running—including while a sort is paused—and the lock glow rests after a minute, keeping CPU near zero.</li><li><b>Clean scrolling at the top edge.</b> The year panel and Category pages stop at their pane&#x27;s top edge instead of sliding into the title bar.</li><li><b>System logs for troubleshooting.</b> Failures and key steps write to Apple&#x27;s system log, with amounts, Merchant names and file names kept private.</li></ul>
+<p>Once 0.3.0 opens your Books, older versions of Luna can&#x27;t. Your Books from before are kept in <code>Before updates</code>.</p>
+      ]]></description>
+      <enclosure url="https://github.com/mazwrld/luna-releases/releases/download/v0.3.0/Luna-0.3.0.dmg" type="application/octet-stream" sparkle:edSignature="4tGEoEmC46flS4RhJN9NR+F7WcoLaZCR8bVTtj5Vw0J85IhLj7ceqH6dJhNvMNQkCDU1j9cZgYCJuxQXL2ShAw==" length="5871156"/>
+    </item>
+    <item>
       <title>Luna 0.2.4</title>
       <pubDate>Mon, 23 Nov 2026 03:18:48 GMT</pubDate>
       <sparkle:version>116</sparkle:version>
