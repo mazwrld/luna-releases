@@ -3,6 +3,19 @@
   <channel>
     <title>Luna</title>
     <item>
+      <title>Luna 0.4.0</title>
+      <pubDate>Thu, 10 Dec 2026 22:13:33 GMT</pubDate>
+      <sparkle:version>167</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Debts, Insights, and a Model of your own.</p>
+<ul><li><b>Debts.</b> A new screen shows what you owe, Loan by Loan and card by card, and about when it&#x27;s all gone. It shows how much goes to interest each month and what you&#x27;ve paid down. The way out chart shows how an extra $50, $100 or $200 a month moves your debt-free month. Paid-off Loans move to Paid off, and with nothing owed you get a receipt stamped Paid in full.</li><li><b>Add a debt in your own words.</b> Type it the way you&#x27;d say it and the Model fills the boxes, or fill them in yourself. Loans now live on Debts, not in Settings → Accounts.</li><li><b>Insights.</b> A new screen reads a year back: three big numbers, your Budget so far, each month, and what Luna noticed. Its side panel has Luna&#x27;s read, what&#x27;s coming up, and a short Recap of your month when you ask for one. Luna works out every number, and the Model only puts them into words.</li><li><b>A year switch.</b> Pick a past year at the top of the left list, and all of Luna moves to it.</li><li><b>The Stamp.</b> Your Books get one picture at the top of the Insights panel. It&#x27;s dealt once, kept for good, and the same on every Mac. Click it and it shimmers.</li><li><b>Pick your own Model</b> in Settings → General → Model, now its own section. Keep Apple on-device, pick None, add your own key for OpenAI, Anthropic, Google Gemini, OpenRouter or Mistral, or use Ollama or any OpenAI-compatible server. Keys stay in your Keychain, never in your Books. The note under the key box says what leaves your Mac. A whole Statement never does.</li><li><b>Your own Model can add Findings.</b> Up to two a year, below Luna&#x27;s own, signed with the Model&#x27;s name. Dismiss one you don&#x27;t want, on every Mac, and ⌘Z brings it back. It never sends a Merchant or a single Transaction.</li><li><b>A Recap that can&#x27;t be written says why</b>, and offers Try again.</li><li><b>A new orb.</b> A ball of deep blue glass, with clouds that fly out of it while Luna works.</li><li><b>Smoother lists.</b> The left list, To check, Statements, Categories and every other list scroll and bounce without dropping frames.</li><li><b>One name, one Category.</b> If two Macs add &quot;Pets&quot; and &quot;pets&quot; before they Sync, Luna makes them one. Income sources do the same. Accounts join only when nothing would be lost; otherwise the newer one becomes &quot;Pets 2&quot;.</li><li><b>Smaller fixes.</b> Rows on the same day keep one order. A line under $1 over budget says &quot;Over by $1&quot;, not &quot;Over by $0&quot;. The year&#x27;s Saved adds up after a Category switches from yearly to monthly. A file dropped twice is read once. Deleting a Statement no longer shuffles the others on your other Macs. Upload works during the first run, except while the first Statements are being read.</li></ul>
+<p>Once 0.4.0 opens your Books, older versions of Luna can&#x27;t. The first time, Luna also fetches everything from iCloud once. Your Books from before are kept in <code>Before updates</code>.</p>
+      ]]></description>
+      <enclosure url="https://github.com/mazwrld/luna-releases/releases/download/v0.4.0/Luna-0.4.0.dmg" type="application/octet-stream" sparkle:edSignature="m4mEbTQv2FwAkZ5RX0ZhcY98iiDjHdnk28WomAfbuUcnn5iSHB6EClbddxH3OQMb2W0J1gk8h58lVQdxBy15Bg==" length="7110316"/>
+    </item>
+    <item>
       <title>Luna 0.3.1</title>
       <pubDate>Tue, 01 Dec 2026 21:40:03 GMT</pubDate>
       <sparkle:version>137</sparkle:version>
