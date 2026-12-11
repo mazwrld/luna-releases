@@ -3,6 +3,18 @@
   <channel>
     <title>Luna</title>
     <item>
+      <title>Luna 0.4.1</title>
+      <pubDate>Fri, 11 Dec 2026 23:17:50 GMT</pubDate>
+      <sparkle:version>174</sparkle:version>
+      <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>A faster Luna, and an orb that shows when your Model is working.</p>
+<ul><li><b>Faster.</b> Luna opens about 20 times faster, Undo is about 10 times faster, and a drop of Statements is read in about a third of the time. Saving and Sync now touch only what changed.</li><li><b>The orb shows Model work.</b> While your Model guesses, writes or adds Findings, the orb fades Blue, Purple, Pink and back. Reading Statements looks the same as before. With Reduce Motion on, the colour still fades but the light holds still, and VoiceOver hears &quot;working&quot;.</li><li><b>Luna&#x27;s read orb in Insights moves</b> while Luna reads Statements or a Model works. Before, it never moved.</li><li><b>Pause holds added Findings too.</b> Pause holds an ask for Findings that&#x27;s out, and dropping Statements stops it until they&#x27;re read, then Luna asks again. A pause lasts until you Resume or close the upload pill.</li><li><b>No ask without a Model.</b> With a key saved but no Model picked, Luna used to send an empty ask with the year&#x27;s numbers. Now it sends nothing.</li><li><b>The Model note in Settings</b> says your Model also adds Findings of its own.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/mazwrld/luna-releases/releases/download/v0.4.1/Luna-0.4.1.dmg" type="application/octet-stream" sparkle:edSignature="Uw3EmbyFVIjZmZAgHpP9erUb/ejOlV14dHhiXEfGpdEEwgXGqioBjtAUyczwC2bo0wGFSbz5NigT1o0Qm+vmBg==" length="7191882"/>
+    </item>
+    <item>
       <title>Luna 0.4.0</title>
       <pubDate>Thu, 10 Dec 2026 22:13:33 GMT</pubDate>
       <sparkle:version>167</sparkle:version>
