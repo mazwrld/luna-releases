@@ -3,6 +3,18 @@
   <channel>
     <title>Luna</title>
     <item>
+      <title>Luna 0.5.2</title>
+      <pubDate>Sat, 12 Dec 2026 19:51:20 GMT</pubDate>
+      <sparkle:version>183</sparkle:version>
+      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>A fix for the Category picker.</p>
+<ul><li><b>The Category picker no longer jumps.</b> Scrolling To check or a Statement while the picker was open used to close it and pop it open again somewhere else, often hanging off the top or bottom of the window. Now scrolling the list closes the picker, the way Mac menus do. Scrolling inside the picker still works.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/mazwrld/luna-releases/releases/download/v0.5.2/Luna-0.5.2.dmg" type="application/octet-stream" sparkle:edSignature="76rp69VSRuldC98XRc/TUdWlmKoEikJ9EndONgcHGyc1sw0/mXk4oCqytD75Zx71v2WrH3kBHn69GRAbZkFSAg==" length="7296191"/>
+    </item>
+    <item>
       <title>Luna 0.5.1</title>
       <pubDate>Sat, 12 Dec 2026 17:17:33 GMT</pubDate>
       <sparkle:version>181</sparkle:version>
