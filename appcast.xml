@@ -3,6 +3,18 @@
   <channel>
     <title>Luna</title>
     <item>
+      <title>Luna 0.5.0</title>
+      <pubDate>Sat, 12 Dec 2026 15:09:59 GMT</pubDate>
+      <sparkle:version>177</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Your Plan moves into the main window, and Settings gets small.</p>
+<ul><li><b>Plan in the left list.</b> Budgets, Accounts and Income are pages in the main window now, under Plan. Back and Forward move between them.</li><li><b>Budgets edited in place.</b> Click an amount to change it. Return saves, Escape cancels, and clicking away or quitting saves too. ⌘Z undoes a Budget change. Each Category shows what it spent in the newest month with a Statement, and Use $X fills in what Luna suggests.</li><li><b>Spouse&#x27;s name</b> is on the Income page now.</li><li><b>A smaller Settings.</b> Settings has three tabs: Look, Model, and Sync &amp; backup. It can be resized, and nothing in it gets cut off. The first time you open it, a note says where Budgets, Accounts and Income went.</li><li><b>Smoother rows.</b> Statements and Categories skip fewer frames when a swipe starts. A row&#x27;s Category chip is a button only on the row under the pointer, so Tab no longer stops on row chips. VoiceOver still finds them.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/mazwrld/luna-releases/releases/download/v0.5.0/Luna-0.5.0.dmg" type="application/octet-stream" sparkle:edSignature="foS/SgdMFH02QUEndD6vflTPd4+lw6jn6p+koPbtCUi+vC8KWe8N7D1ljJWwSxFSMJuD1tSRNJlsG9EWiYoZDg==" length="7296907"/>
+    </item>
+    <item>
       <title>Luna 0.4.1</title>
       <pubDate>Fri, 11 Dec 2026 23:17:50 GMT</pubDate>
       <sparkle:version>174</sparkle:version>
