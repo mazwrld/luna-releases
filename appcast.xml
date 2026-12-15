@@ -3,6 +3,18 @@
   <channel>
     <title>Luna</title>
     <item>
+      <title>Luna 0.6.0</title>
+      <pubDate>Tue, 15 Dec 2026 03:05:47 GMT</pubDate>
+      <sparkle:version>185</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Calmer motion, and a new glass Settings window.</p>
+<ul><li><b>A new Settings.</b> Settings is a glass window with a list on the left: Look, Model, Sync &amp; backup, and About. ⌘1 to ⌘4 or the arrow keys move between them. Each page is a set of cards with a short note under each control. With Reduce Transparency on, the window is solid.</li><li><b>A preview in Look.</b> A small Luna shows your accent, app icon and theme as you pick them.</li><li><b>About.</b> Shows Luna&#x27;s version, a Check for Updates button and the release notes.</li><li><b>Smoother motion.</b> The segmented control and budget bars glide and settle without a bounce. The accent and app icon rings slide to your new pick.</li><li><b>Numbers roll.</b> The big figure, the stat cards, Income and Net worth roll to a new value instead of jumping.</li><li><b>Faster month switching.</b> Lists swap at once when you change month, instead of fading.</li><li><b>New words blur in.</b> A new Recap, Luna&#x27;s read or a Finding clears from a soft blur. A Recap you watched being written doesn&#x27;t blur again.</li><li><b>A gentler first run.</b> The &quot;Load &lt;year&gt;&quot; screen builds up one part at a time.</li><li>With Reduce Motion on, all of this happens at once, and new words fade in with no blur.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/mazwrld/luna-releases/releases/download/v0.6.0/Luna-0.6.0.dmg" type="application/octet-stream" sparkle:edSignature="ooVFOzN37jwI2rvP+272U0muKQlvqKFubiX2tiqukIy8R6oMfSI/PFgGfE+jYWLJiwIJT2P4fNaf/1gCmSiIDA==" length="7416141"/>
+    </item>
+    <item>
       <title>Luna 0.5.2</title>
       <pubDate>Sat, 12 Dec 2026 19:51:20 GMT</pubDate>
       <sparkle:version>183</sparkle:version>
