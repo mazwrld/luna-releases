@@ -3,6 +3,18 @@
   <channel>
     <title>Luna</title>
     <item>
+      <title>Luna 0.6.1</title>
+      <pubDate>Wed, 16 Dec 2026 22:01:15 GMT</pubDate>
+      <sparkle:version>187</sparkle:version>
+      <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>A fix for the Settings window.</p>
+<ul><li><b>No more strip in Settings.</b> A pale band with a line under it could fade in across the page title now and then. It&#x27;s gone. When you scroll a page, its title now sits on clean glass, with Luna&#x27;s soft fade just below it.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/mazwrld/luna-releases/releases/download/v0.6.1/Luna-0.6.1.dmg" type="application/octet-stream" sparkle:edSignature="w8O0bU9GdDnro8EX6WwU7eueEDqNEczI+kHLmj577GeCymmg9GyGo/rwSW2Wglm6qbTI156sWtc//M8QDC51AA==" length="7415613"/>
+    </item>
+    <item>
       <title>Luna 0.6.0</title>
       <pubDate>Tue, 15 Dec 2026 03:05:47 GMT</pubDate>
       <sparkle:version>185</sparkle:version>
