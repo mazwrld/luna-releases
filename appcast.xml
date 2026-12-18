@@ -3,6 +3,18 @@
   <channel>
     <title>Luna</title>
     <item>
+      <title>Luna 0.7.0</title>
+      <pubDate>Fri, 18 Dec 2026 07:43:08 GMT</pubDate>
+      <sparkle:version>191</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Agents on your Mac can read the Books, and money rounds the same way everywhere.</p>
+<ul><li><b>Ask an agent about the Books.</b> Claude Code, Codex or Claude Desktop on this Mac can now read the Books through MCP and answer questions like &quot;what did we spend on Groceries in March?&quot; or &quot;how did our Net worth change this year?&quot;. An agent sees the Accounts, Categories and Budgets, any month, the Transactions (with search), Insights and Net worth. It can&#x27;t change anything, and it never gets a Statement&#x27;s PDF. What it reads goes to that agent&#x27;s own model, which Luna doesn&#x27;t pick.</li><li><b>A new MCP tab in Settings.</b> Turn on &quot;Let agents read the Books on this Mac&quot;. It&#x27;s off until you do, and each Mac has its own switch. Copy buttons put the setup for Claude Code, Codex or Claude Desktop on the clipboard; Luna never edits their files. The tab also says which agent read the Books last, and when. MCP is ⌘4, so About moves to ⌘5.</li><li><b>The lock still holds.</b> If Luna is locked when an agent asks, Luna asks for Touch ID and the agent waits. If Luna is closed, it opens. If MCP is off, the agent is told so in plain words, and a closed Luna stays closed.</li><li><b>Halves round up.</b> $2.50 now shows as $3 (it showed $2). A few other figures move by a cent or a point for the same reason: a Loan&#x27;s first month of interest, &quot;% paid off&quot; on Debts, and a spreadsheet amount like −1.005, which now reads −$1.01.</li><li><b>Safer saves.</b> A deleted Statement&#x27;s PDF is removed even if Luna stops partway, and a removal that fails says so with Retry. Use new keeps the old PDF until the new Statement is saved. A backup that didn&#x27;t happen before you quit is made the next time the Books open.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/mazwrld/luna-releases/releases/download/v0.7.0/Luna-0.7.0.dmg" type="application/octet-stream" sparkle:edSignature="6qrx4nZQK9gt02WWXhDVdMgne7OsfClj6sOM61MQqxanIcG7uXbKCI78ayVOa6nuKH4b3cEYdLonMYDJTxsFDQ==" length="12061133"/>
+    </item>
+    <item>
       <title>Luna 0.6.1</title>
       <pubDate>Wed, 16 Dec 2026 22:01:15 GMT</pubDate>
       <sparkle:version>187</sparkle:version>
