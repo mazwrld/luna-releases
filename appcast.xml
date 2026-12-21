@@ -3,6 +3,18 @@
   <channel>
     <title>Luna</title>
     <item>
+      <title>Luna 0.7.1</title>
+      <pubDate>Mon, 21 Dec 2026 14:55:55 GMT</pubDate>
+      <sparkle:version>199</sparkle:version>
+      <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Fixes for Sync, the Model and MCP, and Luna now has a website.</p>
+<ul><li><b>A safer first sync.</b> If a Mac&#x27;s first claim on an empty iCloud lost its answer, quitting or changing a setting could make Luna think another Mac had claimed it. Luna then moved its own Books aside and was left with none. Luna now saves its claim, so this can&#x27;t happen.</li><li><b>Changes made during a send go out.</b> Anything you change while Luna is sending it to iCloud is sent again once the first send is done.</li><li><b>Who wrote it.</b> Luna&#x27;s read and Recaps now say &quot;Written by Claude Haiku · Nov 14&quot;, or &quot;Apple&#x27;s model&quot; for Apple&#x27;s. Older ones show just the date until they&#x27;re written again. Messages about the Model use the Model you picked, so they no longer say &quot;Apple&#x27;s model&quot; when another Model did the work.</li><li><b>A stricter number check.</b> If the Model&#x27;s words drop a minus sign or spell out a number (&quot;twelve&quot;, &quot;third&quot;, &quot;doubled&quot;, &quot;halved&quot;), Luna shows its own words instead. &quot;One&quot;, &quot;first&quot; and &quot;second&quot; are still fine. A Recap still types out live, but holds back each number until it&#x27;s checked.</li><li><b>Keys changed on another Mac.</b> When you change the picked Model&#x27;s key on another Mac, this Mac asks again with the new key, so rows no longer sit at Guessing.</li><li><b>Low credit says so.</b> When Anthropic says your credit balance is too low, Luna says the account is out of credit, instead of saying it can&#x27;t use the answer.</li><li><b>Add loan.</b> &quot;Luna couldn&#x27;t add it&quot; no longer shows next to &quot;Reading…&quot; while Luna reads a loan you typed in plain words.</li><li><b>MCP waits for the Books.</b> An agent that asks while the Books are still opening, aren&#x27;t set up yet, or failed to open is told which, in plain words. If you turn MCP on after an agent has started, its next ask reaches Luna without restarting the agent. An agent can also disconnect and connect again cleanly.</li><li><b>Luna&#x27;s website.</b> It has a home page, a download page, FAQs and this changelog, in a cream and graphite look that follows your light or dark setting. The bar at the top shows Luna&#x27;s app icon.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/mazwrld/luna-releases/releases/download/v0.7.1/Luna-0.7.1.dmg" type="application/octet-stream" sparkle:edSignature="V81n197AomHkT92tBY7ZY/kCC+NGEw4RridencvfXjZlqer3Uf7iBIFQ6vTXKqxBtGfRTqGeIqOUfaPQbfo9Cw==" length="12135378"/>
+    </item>
+    <item>
       <title>Luna 0.7.0</title>
       <pubDate>Fri, 18 Dec 2026 07:43:08 GMT</pubDate>
       <sparkle:version>191</sparkle:version>
