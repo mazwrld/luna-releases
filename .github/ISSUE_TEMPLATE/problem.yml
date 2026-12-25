@@ -1,0 +1,12 @@
+name: Report a problem
+description: Something in Luna isn't working.
+body:
+  - type: markdown
+    attributes:
+      value: "**Anyone can read this. Don't post a Statement, a CSV or your account numbers.**"
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+    validations:
+      required: true
