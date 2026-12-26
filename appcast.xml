@@ -3,6 +3,18 @@
   <channel>
     <title>Luna</title>
     <item>
+      <title>Luna 1.0.1</title>
+      <pubDate>Sat, 26 Dec 2026 07:47:55 GMT</pubDate>
+      <sparkle:version>221</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Scrolling and switching months are much smoother.</p>
+<ul><li><b>Smoother scrolling.</b> Insights had the worst of the jitter, along with Category pages and the left list. They now scroll with hardly a dropped frame, and Statements and To check are smoother too. It still scrolls and bounces the way a Mac does.</li><li><b>Smoother month switching.</b> Luna drops far fewer frames when you change month, and the rolling numbers and budget bars move more evenly. You may still see one very short pause as the new month&#x27;s page is built.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/mazwrld/luna-releases/releases/download/v1.0.1/Luna-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="7CVzt+wfPqEy48zLq1T4kOIw16j81ofczWiVdSbrap5hcGQaouFqJ6HqTxvWHksDu2fv7aG3zTPhyCAQTQ/5Cw==" length="14603077"/>
+    </item>
+    <item>
       <title>Luna 1.0.0</title>
       <pubDate>Fri, 25 Dec 2026 18:07:04 GMT</pubDate>
       <sparkle:version>216</sparkle:version>
