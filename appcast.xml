@@ -3,6 +3,18 @@
   <channel>
     <title>Luna</title>
     <item>
+      <title>Luna 1.1.1</title>
+      <pubDate>Fri, 01 Jan 2027 21:50:28 GMT</pubDate>
+      <sparkle:version>258</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Luna asks when a CSV isn&#x27;t clear, and keeps what you were typing when it locks.</p>
+<ul><li><b>Dates that read two ways.</b> When every date in a CSV looks like 03/10/2026, Luna used to take it as March 10. Now it asks which day it is, and remembers your answer for the next file like it. RBC always puts the month first, so Luna doesn&#x27;t ask there.</li><li><b>Amounts with a decimal comma.</b> &quot;-12,50&quot; was saved as $1,250.00 out. Now Luna reads it as $12.50 out, and asks you to check the columns first.</li><li><b>CSV lines that don&#x27;t look right.</b> In a CSV from American Express, EQ Bank, Neo or RBC, a line with an extra filled cell used to come in with that cell dropped. Now Luna asks, and names the line. When you show Luna the columns, it also refuses an amount like &quot;(12.00&quot; or &quot;--12.00&quot; and names its line. CSVs you already added aren&#x27;t read again, so if one had dates or amounts like these, look it over.</li><li><b>Half-typed text is kept.</b> If Luna locked while you were typing a name or an amount on Income, Accounts, Debts or Budgets, and you then quit, the text was lost. Now it&#x27;s saved. If a first sync replaces this Mac&#x27;s Books with the ones in iCloud, half-typed text is dropped, so it can&#x27;t land in the wrong Books.</li><li><b>Missing guesses and words.</b> Insights could be left without the Model&#x27;s words if you deleted a Statement or added a Category while the Model was guessing. And when a Transfer came apart, the side left in To check got no guess. Luna now asks for both, so a Model you pay for gets a few more questions.</li><li><b>Retired Income sources keep their name.</b> If you retired one on one Mac while its new name was half typed on another, the half name was saved on both.</li><li><b>Agents see every month.</b> An agent was told a month was empty, or a year wasn&#x27;t there, when only a later Statement had Transactions in it. Now it gets an answer, and is told how many Statements are in.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/mazwrld/luna-releases/releases/download/v1.1.1/Luna-1.1.1.dmg" type="application/octet-stream" sparkle:edSignature="bl3wYgwjhbr75f5mP71575vdv+MW0yhnrxJb9ThBZA70jfQyX4rRioRb9yGB42akNPM6UFaaJImF5HzXjG8vAg==" length="14785829"/>
+    </item>
+    <item>
       <title>Luna 1.1.0</title>
       <pubDate>Mon, 28 Dec 2026 01:46:31 GMT</pubDate>
       <sparkle:version>241</sparkle:version>
